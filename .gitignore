@@ -1,5 +1,9 @@
 *.exe
 *.bat
+!build.bat
+!build-win64.bat
+/build/win32/
+/build/win64/
 *.log
 *.o
 *.ppu
